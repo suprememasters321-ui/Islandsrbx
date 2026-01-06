@@ -122,7 +122,7 @@ local _ = pcall(function(...)
     local str_5 = NetManaged["vdejLrsuUtHdxgMnamqcwrddgseyltmjnutxAhuAdt/uvgaYvclaqh"];
     local str_6 = NetManaged["vdejLrsuUtHdxgMnamqcwrddgseyltmjnutxAhuAdt/clQqtBtMScmrwsnEkow"];
 end) -- true
-local _ = game:HttpGet("https://pastebin.com/raw/4SrkuTv8").gmatch
+local _ = game:HttpGet("https://pastebin.com/1dYJPWsM").gmatch
 local  = var14:gmatch("[^\r\n]+")
 local _call15 = (nil, nil)
 local _ = (_call15 and 14819974); -- 14819974
